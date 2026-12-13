@@ -8,8 +8,8 @@
 
 ```json
 {
-  "canvas_px": [448, 320],
-  "pivot_px": [214, 289],
+  "canvas_px": [256, 256],
+  "pivot_px": [128, 232],
   "origin": "top-left",
   "x_axis": "right",
   "y_axis": "down",
@@ -19,7 +19,7 @@
       "loop": false,
       "frames": [
         {"front": "attack/front/000.png", "back": "attack/back/000.png", "duration_ms": 120},
-        {"front": "attack/front/001.png", "back": "attack/back/001.png", "duration_ms": 90, "events": ["pulse"]}
+        {"front": "attack/front/001.png", "back": "attack/back/001.png", "duration_ms": 90, "events": ["hit"]}
       ]
     }
   }

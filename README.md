@@ -1,11 +1,29 @@
 # 2D 手游战斗美术 Skills
 
-角色与场景共用同一份赛璐璐画风参考。角色 Skill 负责随角色动作的部件和装备。场景 Skill 负责建筑、地面物品和道具的破坏状态。
+这两个 Skill 共用一套赛璐璐画风规范。角色 Skill 制作随人物运动的部件和装备，场景 Skill 制作建筑、地面物件和道具的破坏状态。
 
-| Skill | 主要用途 | 示例 |
+## 角色示例 · 荒野侦察员
+
+[播放 60 fps 动作合集](skills/sd-character-art/assets/scout/motion/actions-60fps.mp4) · [正背站姿 PNG](skills/sd-character-art/assets/scout/standing.png) · [举镜原画 PNG](skills/sd-character-art/assets/scout/binoculars.png) · [造型与提示词](skills/sd-character-art/assets/scout/README.md)
+
+每格左边是前侧，右边是后侧，两边都朝画面右方。下表自动播放 WebP，点击动图可打开对应的 GIF。
+
+| 跑动 | 跳跃 |
+| :---: | :---: |
+| [![跑动的正背视角，双脚交替触地和腾空](skills/sd-character-art/assets/scout/motion/run.webp)](skills/sd-character-art/assets/scout/motion/run.gif) | [![跳跃的正背视角，从下蹲蓄力到落地缓冲](skills/sd-character-art/assets/scout/motion/jump.webp)](skills/sd-character-art/assets/scout/motion/jump.gif) |
+| **蹲下** | **匍匐前进** |
+| [![蹲下的正背视角，屈膝停留后站起](skills/sd-character-art/assets/scout/motion/crouch.webp)](skills/sd-character-art/assets/scout/motion/crouch.gif) | [![匍匐前进的正背视角，双手交替向前伸](skills/sd-character-art/assets/scout/motion/crawl.webp)](skills/sd-character-art/assets/scout/motion/crawl.gif) |
+| **站姿原画** | **举镜观察** |
+| [![荒野侦察员的正背站姿](skills/sd-character-art/assets/scout/standing.png)](skills/sd-character-art/assets/scout/standing.png) | [![双手把望远镜从胸前举到眼前，观察后放下](skills/sd-character-art/assets/scout/motion/look.webp)](skills/sd-character-art/assets/scout/motion/look.gif) |
+
+> 用 $sd-character-art 把这张角色设定画成朝右的 Q 版战斗小人。按每秒 60 帧制作跑动、跳跃、蹲下、匍匐前进和举镜观察。正背两面同步，每个动作各导出一张循环 GIF。
+
+## 选择 Skill
+
+| Skill | 主要用途 | 示例与指南 |
 | --- | --- | --- |
-| [SD 角色美术](skills/sd-character-art/SKILL.md) | 绘制正背两套 Q 版精灵，按服装拆件，制作骨骼动画和透明帧 | [灯芯正背面](skills/sd-character-art/assets/wick/battle/turnaround.png) · [跑动 GIF](skills/sd-character-art/assets/wick/battle/run.gif) · [手臂试装](skills/sd-character-art/assets/wick/joints/elbow-fit.png) |
-| [场景与物件美术](skills/sd-environment-art/SKILL.md) | 从场景参考中提取建筑、道具和遮挡层，区分可摧毁和不可摧毁的物件 | [木箱破坏前后、固定路桩与角色比例](skills/sd-environment-art/assets/street-props/scale-review.png) |
+| [SD 角色美术](skills/sd-character-art/SKILL.md) | 绘制正背两套 Q 版精灵，按服装拆件，制作骨骼动画和透明帧 | [角色分件](skills/sd-character-art/references/parts.md) · [蜜柑的靴口修正](skills/sd-character-art/references/rig.md#蜜柑的靴口错位) |
+| [场景与物件美术](skills/sd-environment-art/SKILL.md) | 从场景参考中提取建筑、道具和遮挡层，区分可摧毁和不可摧毁的物件 | [维修铺拆解](skills/sd-environment-art/references/scene-analysis.md) · [物件破坏前后](skills/sd-environment-art/references/prop-states.md) |
 
 ## 安装到项目
 
@@ -19,6 +37,4 @@
 
 ## 维护共用画风
 
-仓库中的示例选用可直接打开的 PNG 或 GIF。实际项目的素材按项目目录交付，检查预览和中间稿放进工作区约定的临时目录。需要分发压缩包时再按委托打包。
-
-修改[战斗画风规范](shared/battle-style.md)或替换[灯芯待机参考](shared/wick-idle.png)后，在仓库根目录运行 `python tools/sync_style.py` 更新两份 Skill 中的副本。运行 `python tools/sync_style.py --check` 可核对是否同步。
+修改[战斗画风规范](shared/battle-style.md)后，在仓库根目录运行 `python tools/sync_style.py` 更新两个 Skill 里的副本。运行 `python tools/sync_style.py --check` 可核对是否同步。项目的角色比例和装备以各自的定稿为准。

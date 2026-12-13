@@ -17,7 +17,7 @@ description: 仅在明确点名 $sd-character-art 时启用。为 2D 手游制�
 | 已有透明帧或动作表 | 逐帧量取选区和根点，沿用项目动作名、循环和事件。直接按下表选导出流程。 |
 | 游戏截图报错 | 先定位版本、视角、动作和相位。用相同裁切对照原画、导出帧与游戏画面。若只在游戏中出错，查当前贴图、镜像、绘制顺序和动作混合。只有截图时区分已观察的现象和待验证原因。 |
 
-沿用用户确认的比例与画风，弃用的素材不再作为参考。双视角委托按[正背主图](references/art-direction.md#给转身画两套主图)分别作画，保持角色自身左右、屏幕朝向和动作时钟一致。场景配套再查[共用画风](references/battle-style.md)和[灯芯比例参照](assets/style/wick-idle.png)。随身道具沿用同一物品 ID 与造型，独立场景物件可交给 `sd-environment-art`。
+沿用用户确认的比例与画风，弃用的素材不再作为参考。双视角委托按[正背主图](references/art-direction.md#给转身画两套主图)分别作画，保持角色自身左右、屏幕朝向和动作时钟一致。场景配套按[共用画风](references/battle-style.md)核对项目角色与物件的比例。随身道具沿用同一物品 ID 与造型，独立场景物件可交给 `sd-environment-art`。
 
 ## 动作与返修
 
@@ -43,4 +43,4 @@ description: 仅在明确点名 $sd-character-art 时启用。为 2D 手游制�
 
 动画按[动作验收](references/motion.md#看一遍动作再交付)连播实际结果。返修复看问题帧、相邻帧和相关衔接，检查未指定的动作是否受影响。按[工程交付](references/export.md#工程与版本交付)保留已确认版本，说明实际输出、已完成的检查及尚未验证的部分。成品和中间稿按工作区约定分开，只在用户要求时打包。
 
-红辫修女的[早期走路实例](references/exorcist-sister-walk.md)记录连续腿片和绑带裁边，[V016 实例](references/exorcist-sister-v016.md)记录正背与基建、换层和 Godot 复核。两者各有专用绑定格式。灯芯的[正背定稿](assets/wick/battle/turnaround.png)和[跑动预览](assets/wick/battle/run.gif)可用于对照视角与节拍。案例的尺寸、装备和帧数只适用于对应版本。
+[荒野侦察员的五组动作](assets/scout/README.md#动作预览)展示如何对照正背视角的接地、手势与装备侧别。红辫修女的[早期走路实例](references/exorcist-sister-walk.md)记录连续腿片和绑带裁边，[V016 实例](references/exorcist-sister-v016.md)记录正背与基建、换层和 Godot 复核。两者各有专用绑定格式。案例的尺寸、装备和帧数只适用于对应版本。

@@ -2,14 +2,21 @@
 
 用 ImageGen 为同一个角色绘制正背两个视角的 2D 赛璐璐精灵。按服装和动作规划关节分件、补画和遮挡，再用骨骼动画或逐帧替换制作游戏需要的动作。制作流程见 [SKILL.md](SKILL.md)。
 
-## 灯芯示例
+## 荒野侦察员
 
-| 打开素材 | 看什么 |
-| --- | --- |
-| [正背造型 PNG](assets/wick/battle/turnaround.png) | 从正面转到背面后，发型、斜背带和浮灯的位置 |
-| [正背跑动 GIF](assets/wick/battle/run.gif) | 对照两个视角的接地、抬脚和腾空节拍 |
-| [手臂量尺 PNG](assets/wick/joints/arm-measurements.png) | 肩、肘、腕的测量位置，以及上臂和前臂各自的长度 |
-| [肘部试装 PNG](assets/wick/joints/elbow-fit.png) | 从伸直到微屈时，观察上臂袖片怎样盖住前臂接缝 |
+[播放 60 fps 动作合集](assets/scout/motion/actions-60fps.mp4) · [正背站姿 PNG](assets/scout/standing.png) · [举镜原画 PNG](assets/scout/binoculars.png) · [造型与提示词](assets/scout/README.md)
+
+每格左边是前侧，右边是后侧，两边都朝画面右方。下表自动播放 WebP，点击动图可打开对应的 GIF。
+
+| 跑动 | 跳跃 |
+| :---: | :---: |
+| [![跑动的正背视角，双脚交替触地和腾空](assets/scout/motion/run.webp)](assets/scout/motion/run.gif) | [![跳跃的正背视角，从下蹲蓄力到落地缓冲](assets/scout/motion/jump.webp)](assets/scout/motion/jump.gif) |
+| **蹲下** | **匍匐前进** |
+| [![蹲下的正背视角，屈膝停留后站起](assets/scout/motion/crouch.webp)](assets/scout/motion/crouch.gif) | [![匍匐前进的正背视角，双手交替向前伸](assets/scout/motion/crawl.webp)](assets/scout/motion/crawl.gif) |
+| **站姿原画** | **举镜观察** |
+| [![荒野侦察员的正背站姿](assets/scout/standing.png)](assets/scout/standing.png) | [![双手把望远镜从胸前举到眼前，观察后放下](assets/scout/motion/look.webp)](assets/scout/motion/look.gif) |
+
+观察跑动时哪只靴子承重，再看匍匐时换成哪只手撑地。举镜时，右臂的缠带在前侧图从画面左边抬起，在后侧图从右边抬起。[逐个查看帧数、时长和检查要点](assets/scout/README.md#动作预览)。
 
 ## 安装与使用
 

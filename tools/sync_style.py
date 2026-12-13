@@ -1,4 +1,4 @@
-"""把仓库共用的画风说明与参照图同步到可独立安装的技能目录。"""
+"""把仓库共用的画风说明同步到可独立安装的技能目录。"""
 
 import argparse
 import sys
@@ -12,7 +12,6 @@ SKILLS = ("sd-character-art", "sd-environment-art")
 # 键是 shared 下的源文件，值是每个技能内的安装路径。
 RESOURCES = {
     "battle-style.md": "references/battle-style.md",
-    "wick-idle.png": "assets/style/wick-idle.png",
 }
 
 
