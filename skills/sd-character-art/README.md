@@ -16,7 +16,7 @@
 | **站姿原画** | **举镜观察** |
 | [![荒野侦察员的正背站姿](assets/scout/standing.png)](assets/scout/standing.png) | [![双手把望远镜从胸前举到眼前，观察后放下](assets/scout/motion/look.webp)](assets/scout/motion/look.gif) |
 
-观察跑动时哪只靴子承重，再看匍匐时换成哪只手撑地。举镜时，右臂的缠带在前侧图从画面左边抬起，在后侧图从右边抬起。[逐个查看帧数、时长和检查要点](assets/scout/README.md#动作预览)。
+[看手臂特写](assets/scout/motion/hands-60fps.mp4)。前 3.8 秒跟着两只手看望远镜从胸前抬起、贴眼和放下。后半段看匍匐换手，掌心朝地，指腹先后接触地面。[逐个查看帧数、时长和检查要点](assets/scout/README.md#动作预览)。
 
 ## 安装与使用
 

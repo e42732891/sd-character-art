@@ -6,7 +6,7 @@
 
 [播放 60 fps 动作合集](skills/sd-character-art/assets/scout/motion/actions-60fps.mp4) · [正背站姿 PNG](skills/sd-character-art/assets/scout/standing.png) · [举镜原画 PNG](skills/sd-character-art/assets/scout/binoculars.png) · [造型与提示词](skills/sd-character-art/assets/scout/README.md)
 
-每格左边是前侧，右边是后侧，两边都朝画面右方。下表自动播放 WebP，点击动图可打开对应的 GIF。
+每格左边是前侧，右边是后侧，两边都朝画面右方。下表自动播放 WebP，点击动图可打开对应的 GIF。[手臂特写](skills/sd-character-art/assets/scout/motion/hands-60fps.mp4)放大展示举镜时的握法和匍匐时的换手。
 
 | 跑动 | 跳跃 |
 | :---: | :---: |
@@ -16,7 +16,7 @@
 | **站姿原画** | **举镜观察** |
 | [![荒野侦察员的正背站姿](skills/sd-character-art/assets/scout/standing.png)](skills/sd-character-art/assets/scout/standing.png) | [![双手把望远镜从胸前举到眼前，观察后放下](skills/sd-character-art/assets/scout/motion/look.webp)](skills/sd-character-art/assets/scout/motion/look.gif) |
 
-> 用 $sd-character-art 把这张角色设定画成朝右的 Q 版战斗小人。按每秒 60 帧制作跑动、跳跃、蹲下、匍匐前进和举镜观察。正背两面同步，每个动作各导出一张循环 GIF。
+> 用 $sd-character-art 把这张角色设定画成朝右的 Q 版战斗小人，保持闭口浅笑。按每秒 60 帧制作跑动、跳跃、蹲下、匍匐前进和举镜观察。正背两面同步，每个动作各导出一张循环 GIF。
 
 ## 选择 Skill
 
