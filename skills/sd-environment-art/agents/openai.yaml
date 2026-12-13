@@ -1,0 +1,4 @@
+interface:
+  display_name: "SD 战斗场景与物件美术"
+  short_description: "拆解场景，绘制与角色同画风的建筑、可摧毁道具和不可摧毁道具"
+  default_prompt: "用 $sd-environment-art 拆解这张街景，制作与角色同画风的建筑和道具，分别交付可摧毁与不可摧毁的物件。"
