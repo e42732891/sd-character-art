@@ -56,6 +56,15 @@ class BootBinding(unittest.TestCase):
         self.assertEqual((leg["ankle_deg"], leg["cuff_drift_px"]), (90, 5))
         self.assertTrue(any("ankle_deg" in e for e in result["errors"]))
 
+    def test_rotation_at_cuff_pivot_is_not_hidden_by_zero_offset(self):
+        result = self.check({"leftFoot": {"angle": 90}}, "--left-cuff", "6", "6",
+                            "--ankle-deg", "0", loop=True, code=1)
+        leg = result["frames"][0]["left"]
+        self.assertEqual((leg["gap_px"], leg["shin_drift_px"]), (0, 0))
+        self.assertEqual((leg["cuff_offset_px"], leg["cuff_drift_px"]), (0, 0))
+        self.assertEqual(leg["ankle_deg"], 90)
+        self.assertTrue(any("ankle_deg" in error for error in result["errors"]))
+
     def test_sliding_ankle_with_unchanged_length_and_tilt(self):
         result = self.check({"leftFoot": {"angle": -90, "offset": [20, -20]}}, code=1)
         leg = result["frames"][0]["left"]
