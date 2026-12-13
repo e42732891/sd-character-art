@@ -4,17 +4,17 @@
 
 ## 角色示例 · 荒野侦察员
 
-[播放 60 fps 动作合集](skills/sd-character-art/assets/scout/motion/actions-60fps.mp4) · [正背站姿 PNG](skills/sd-character-art/assets/scout/standing.png) · [举镜原画 PNG](skills/sd-character-art/assets/scout/binoculars.png) · [造型与提示词](skills/sd-character-art/assets/scout/README.md)
+[播放 60 fps 动作合集](examples/scout/motion/actions-60fps.mp4) · [正背站姿 PNG](examples/scout/standing.png) · [举镜原画 PNG](examples/scout/binoculars.png) · [造型与提示词](examples/scout/README.md)
 
-每格左边是前侧，右边是后侧，两边都朝画面右方。下表自动播放 WebP，点击动图可打开对应的 GIF。[手臂特写](skills/sd-character-art/assets/scout/motion/hands-60fps.mp4)放大展示举镜时的握法和匍匐时的换手。
+每格左边是前侧，右边是后侧，两边都朝画面右方。下表自动播放 WebP，点击动图可打开对应的 GIF。[手臂特写](examples/scout/motion/hands-60fps.mp4)放大展示举镜时的握法和匍匐时的换手。[查看肘、腕、膝的修正前后对照](examples/scout/README.md#关节修正对照)。
 
 | 跑动 | 跳跃 |
 | :---: | :---: |
-| [![跑动的正背视角，双脚交替触地和腾空](skills/sd-character-art/assets/scout/motion/run.webp)](skills/sd-character-art/assets/scout/motion/run.gif) | [![跳跃的正背视角，从下蹲蓄力到落地缓冲](skills/sd-character-art/assets/scout/motion/jump.webp)](skills/sd-character-art/assets/scout/motion/jump.gif) |
+| [![跑动的正背视角，双脚交替触地和腾空](examples/scout/motion/run.webp)](examples/scout/motion/run.gif) | [![跳跃的正背视角，从下蹲蓄力到落地缓冲](examples/scout/motion/jump.webp)](examples/scout/motion/jump.gif) |
 | **蹲下** | **匍匐前进** |
-| [![蹲下的正背视角，屈膝停留后站起](skills/sd-character-art/assets/scout/motion/crouch.webp)](skills/sd-character-art/assets/scout/motion/crouch.gif) | [![匍匐前进的正背视角，双手交替向前伸](skills/sd-character-art/assets/scout/motion/crawl.webp)](skills/sd-character-art/assets/scout/motion/crawl.gif) |
+| [![蹲下的正背视角，屈膝停留后站起](examples/scout/motion/crouch.webp)](examples/scout/motion/crouch.gif) | [![匍匐前进的正背视角，双手交替向前伸](examples/scout/motion/crawl.webp)](examples/scout/motion/crawl.gif) |
 | **站姿原画** | **举镜观察** |
-| [![荒野侦察员的正背站姿](skills/sd-character-art/assets/scout/standing.png)](skills/sd-character-art/assets/scout/standing.png) | [![双手把望远镜从胸前举到眼前，观察后放下](skills/sd-character-art/assets/scout/motion/look.webp)](skills/sd-character-art/assets/scout/motion/look.gif) |
+| [![荒野侦察员的正背站姿](examples/scout/standing.png)](examples/scout/standing.png) | [![双手把望远镜从胸前举到眼前，观察后放下](examples/scout/motion/look.webp)](examples/scout/motion/look.gif) |
 
 > 用 $sd-character-art 把这张角色设定画成朝右的 Q 版战斗小人，保持闭口浅笑。按每秒 60 帧制作跑动、跳跃、蹲下、匍匐前进和举镜观察。正背两面同步，每个动作各导出一张循环 GIF。
 
@@ -27,7 +27,7 @@
 
 ## 安装到项目
 
-克隆仓库后，从 `skills/` 将需要的完整子目录复制到目标项目的 `.agents/skills/`。角色 Skill 安装后的入口是 `.agents/skills/sd-character-art/SKILL.md`，场景 Skill 的入口是 `.agents/skills/sd-environment-art/SKILL.md`。两者可以独立安装。
+克隆仓库后，从 `skills/` 将需要的完整子目录复制到目标项目的 `.agents/skills/`。角色 Skill 安装后的入口是 `.agents/skills/sd-character-art/SKILL.md`，场景 Skill 的入口是 `.agents/skills/sd-environment-art/SKILL.md`。两者可以独立安装。仓库里的 `examples/` 仅供浏览，无需复制。升级旧版时先保留本地修改，再用新版完整替换对应的 Skill 目录，避免旧版示例残留。
 
 角色 Skill 需要在请求中明确写出 `$sd-character-art`，以免和其他角色美术工具同时触发。附上自己的角色定稿后，可按[绑定指南](skills/sd-character-art/references/rig.md)制作动作，再按[动作验收清单](skills/sd-character-art/references/motion.md#看一遍动作再交付)检查导出结果。
 

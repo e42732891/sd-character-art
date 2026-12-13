@@ -1,7 +1,7 @@
 interface:
   display_name: "手游 SD 战斗角色美术"
   short_description: "制作正背与基建小人，按服装拆件，绑定骨骼并检查走跑步态和动作遮挡"
-  default_prompt: "用 $sd-character-art 把我的角色设定做成正背两套 2D 战斗小人，交付待机、跑动、攻击、受击死亡的透明 PNG 和同步 GIF。"
+  default_prompt: "用 $sd-character-art 按我给出的设定、视角和动作要求制作或检查 SD 素材，复核比例、关节轮廓、遮挡和接触点，按约定格式交付。"
 
 policy:
   allow_implicit_invocation: false
